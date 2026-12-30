@@ -23,7 +23,7 @@ Use a recognized CHD v5 or NM00012 ISO and a compatible card. Setup accepts loos
 
 See the [installation guide](dev/release/Readme.txt) for file names, BIOS detection and update instructions.
 
-## Optional Sveakungen Arcade 0.2.5
+## Optional Sveakungen Arcade 0.2.6
 
 Choose one portable launcher. Extract it to a writable folder and open **Sveakungen Arcade.exe**. Select Time Crisis 3 and use **Locate game** to point to **Play Time Crisis 3.exe** if necessary.
 

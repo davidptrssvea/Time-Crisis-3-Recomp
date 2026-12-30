@@ -14,7 +14,9 @@ Download **Time-Crisis-3-Windows-Setup.exe** for the game launcher, local instal
 
 ## Optional launcher
 
-Choose one **Sveakungen Arcade v0.2.5** ZIP. The illustrated and No AI Artwork editions share the same features and TC3 Setup. Extract the ZIP and use **Locate game** if needed.
+Choose one **Sveakungen Arcade v0.2.6** ZIP. The illustrated and No AI Artwork editions share the same features and TC3 Setup. Extract the ZIP and use **Locate game** if needed.
+
+Arcade 0.2.6 verifies the ZIP again before replacement and skips the 0.2.5 pair after a Defender alert in the illustrated edition. If Windows blocks an update, leave security protection enabled and check Protection History.
 
 ## Verification and known issue
 
