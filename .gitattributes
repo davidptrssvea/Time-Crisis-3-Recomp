@@ -1,0 +1,2 @@
+# Preserve byte-for-byte checksums across clones and source exports.
+* -text
