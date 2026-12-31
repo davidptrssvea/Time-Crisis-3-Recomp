@@ -2,6 +2,14 @@
 
 A Windows x64 launcher, installer and native runtime for your own Time Crisis 3 arcade media. Play solo as either player, use local split screen or connect two PCs over LAN. The game, card data, System 246 BIOS and generated game modules are excluded.
 
+## Add TC3 to Sveakungen Arcade
+
+1. In Arcade, open **Settings → Check versions**. If offered, choose **Update Arcade 0.2.6** and restart Arcade. Both editions work. You can leave TC3 uninstalled until you want to play.
+2. Select **Time Crisis 3 → INSTALL → Check online**. Arcade verifies the signed release information and the installer before opening Setup. Follow steps 2 and 3 below using [your own supported media](#supported-media).
+3. Already installed? Choose **Time Crisis 3 → Game Settings → Locate game** and select **Play Time Crisis 3.exe**. Use **Start** to open the launcher or **Direct Start** to play with your saved settings.
+
+If Arcade cannot update or Windows blocked the older illustrated 0.2.5 build, leave protection enabled and any quarantined files in place. Close Arcade and extract the [matching 0.2.6 edition](#optional-sveakungen-arcade-026) into your existing portable Arcade folder. Keep your Data and Artwork folders. You do not need to install TC4.
+
 ## Install on Windows
 
 1. Download [Windows Setup 0.1.3](https://github.com/davidptrssvea/Time-Crisis-3-Recomp/releases/download/v0.1.3/Time-Crisis-3-Windows-Setup.exe). It includes **Play Time Crisis 3.exe** and **TC3 Updates.exe**. No separate development tools are needed to play.
